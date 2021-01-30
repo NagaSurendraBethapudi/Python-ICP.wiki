@@ -32,3 +32,10 @@ Completed this program in two ways
 ### Type 2:
 1. Initially the characters in line are lowered and spaces are removed
 2. Now by using for loop we are comparing the each word against the words in dictionary and appending the count
+
+***
+## Conclusion :
+1. We learned how to convert the values in a list and pushing them into a another list.
+2. In class i got to know more info about loops, lists, functions and a sample program about car rentals using functions and loops.
+### Challenge:
+1. Question 1 and Question 2 are bit easy , in question 3 i spent more time on how to store the output back to input file.
