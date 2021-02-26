@@ -1,3 +1,7 @@
+### Video link : https://drive.google.com/file/d/1e7d9VdqepMZizdDZy4Bdg_AhS30KttYJ/view?usp=sharing
+
+***
+ 
 ## Question 1 : 
 Apply K means clustering in the data set provided below:https://umkc.box.com/s/a9lzu9qoqfkbhjwk5nz9m6dyybhl1wqy
 1. Remove any null values by the mean.
