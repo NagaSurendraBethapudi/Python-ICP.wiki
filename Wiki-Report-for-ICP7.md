@@ -58,7 +58,7 @@ Apply the following on the “input.txt” file https://en.wikipedia.org/wiki/Go
 6. Named Entity Recognition
 ## Answer : 
 1. Tokenization : 
-Tokenization is a process of breaking a stream o text into words, phrases.
+Tokenization is a process of breaking a stream of text into words, phrases.
 
 sentence tokenization -breaking text into sentences
 
