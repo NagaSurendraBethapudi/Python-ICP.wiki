@@ -1,3 +1,8 @@
+### Video Link : https://drive.google.com/file/d/1aIbaNKQk1Lw9lGatNIEYuNLKUI5cD6pO/view?usp=sharing
+
+***
+
+
 ## Question 1:
 Use the use case in the class https://umkc.box.com/s/3cvfiwc81lhgygc67deyeqs8m858lld0In  :  
 Add more Dense layers to the existing code and check how the accuracy changes
