@@ -38,7 +38,22 @@ In the code provided https://umkc.box.com/s/3so2s3dx7cjp4hwnurjx6t3it161ptey, th
 ## Explanation 
 1. Imported the libraries
 2. Imported the data
-3. Found Accuracy and loss of the model 
+While importing the code given in the question, we got error like categories is not defined , so i looked over kaggle for categories.
+ #https://www.kaggle.com/arihantjain09/20-groups-best-predictions-and-visuals`
+ * categories = ['alt.atheism', 'sci.space']
+3. Build the model
+```#Building the model.
+model = Sequential()
+model.add(Embedding(vocab_size, 50, input_length=max_review_len)) 
+model.add(Flatten()) #flatten has to be done after embedding
+model.add(Dropout(0.2)) #dropping some outliers
+model.add(layers.Dense(300,activation='relu'))
+model.add(layers.Dense(1, activation='sigmoid'))
+#compilation
+model.compile(loss='binary_crossentropy',optimizer='adam',metrics=['acc'])
+history=model.fit(padded_train,y_train, epochs=5, verbose=True, validation_data=(paded_test,y_test), batch_size=64)
+```
+4. Found Accuracy and loss of the model 
 
 ![](https://github.com/NagaSurendraBethapudi/Python-ICP/blob/main/ICP-10/Screenshots/DL%203%20Q3%20Accuracy%20and%20Loss.PNG)
 
