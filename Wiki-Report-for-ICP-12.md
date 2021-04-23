@@ -3,7 +3,7 @@
 ***
 ## Question 1 : 
 Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
-## Explanation : 
+### Explanation : 
 1. Imported the libraries, data and done pre-processing of text data
 2. Printed some keywords of positive and negative tweets
 
@@ -23,7 +23,7 @@ model = load_model('twitter_model.h5')
 ***
 ## Question 2: 
 Apply GridSearchCV on the source code provided in the class
-## Explanation : 
+### Explanation : 
 Applied grid search and found best parameters
 
 ![](https://github.com/NagaSurendraBethapudi/Python-ICP/blob/main/ICP-12/Screen%20shots/GridSearchCV.JPG)
@@ -32,7 +32,7 @@ Passed the same parameters for finding accuracy, loss, score.
 
 ***
 ## Question 3 : Apply the code on spam data set available in the source code (text classification on the spam.csvdata set)
-## Explanation : 
+### Explanation : 
 1. Imported the libraries, data and done pre-processing.
 2. Printed some keywords of spam and ham mails
 ![](https://github.com/NagaSurendraBethapudi/Python-ICP/blob/main/ICP-12/Screen%20shots/Mail_wordcloud.jpg)
